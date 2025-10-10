@@ -1,0 +1,11 @@
+[params.homeInfoParams]
+  Title = "Willkommen bei VanEssentials 🚐"
+  Content = "Transport & Werkstatt Tools. Kurz erklärt. Ehrlich verlinkt."
+
+  [[params.homeInfoParams.buttons]]
+    name = "Produkte"
+    url = "/products/"
+
+  [[params.homeInfoParams.buttons]]
+    name = "Über uns"
+    url = "/about/"
